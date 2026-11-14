@@ -1,0 +1,17 @@
+{
+  "name": "builder-cognitive-loop",
+  "owner": {
+    "name": "XD Labs",
+    "url": "https://github.com/Rbm3267/builder-cognitive-loop"
+  },
+  "metadata": {
+    "description": "A 6-step build loop and 4 quality gates for working with AI coding assistants"
+  },
+  "plugins": [
+    {
+      "name": "builder-cognitive-loop",
+      "source": "./",
+      "description": "A 6-step build loop and 4 quality gates for working with AI coding assistants"
+    }
+  ]
+}
