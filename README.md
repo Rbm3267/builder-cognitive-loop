@@ -1,51 +1,24 @@
 # Builder Cognitive Loop
 
-A 6-step build loop and 4 quality gates for working with an AI coding assistant. It is model-agnostic and designed to work with any coding agent (Claude Code, Google Antigravity, Gemini CLI, Cursor, Windsurf, Aider, GitHub Copilot, or custom LLM harness).
+A 6-step build loop and 4 quality gates for working with an AI coding assistant. It ships as a Claude Code skill (`SKILL.md`) and is written to work with any assistant that reads skill files.
 
 **Why it exists.** AI makes code cheap to write. What stays hard is knowing what to build, reviewing every diff, and trusting what you ship. The loop puts the effort there.
 
-## Installation & Setup
+**Install (Claude Code Plugin).**
 
-Because the loop is defined in universal Markdown (`SKILL.md`), you can install it into any agent:
-
-### Claude Code
-
-**As a Claude Plugin:**
 ```bash
 claude plugin marketplace add Rbm3267/builder-cognitive-loop
 claude plugin install builder-cognitive-loop@builder-cognitive-loop
 ```
 
-**As a local skill:**
+**Install (Local Skill).**
+
 ```bash
 mkdir -p ~/.claude/skills/builder-cognitive-loop
 cp SKILL.md ~/.claude/skills/builder-cognitive-loop/SKILL.md
 ```
 
-### Google Antigravity & Gemini CLI
-
-```bash
-mkdir -p ~/.gemini/config/skills/builder-cognitive-loop
-cp SKILL.md ~/.gemini/config/skills/builder-cognitive-loop/SKILL.md
-```
-
-### Cursor & Windsurf
-
-Copy `SKILL.md` into your project rules directory:
-```bash
-mkdir -p .cursor/rules
-cp SKILL.md .cursor/rules/builder-cognitive-loop.md
-```
-*(Or append the contents of `SKILL.md` to `.cursorrules` / `.windsurfrules`)*
-
-### Aider & Other CLI Agents
-
-Pass the skill file as reference context:
-```bash
-aider --read SKILL.md
-```
-
----
+Claude Code picks the skill up when your request matches its description (new feature, UI redesign, diff review, release prep).
 
 ## The loop in one view
 
@@ -60,7 +33,7 @@ Full text: [SKILL.md](./SKILL.md).
 
 ## Worked example: Sola AIR
 
-[Sola AIR](https://github.com/Rbm3267/sola-air) is a small reactive framework and compiler (about 7.5 kB gzipped core). It was built with this loop over four weeks (first commit on 2026-08-27). By 2026-11-13 it had 13 npm packages, a VS Code extension, a Chrome extension, and 137 pull requests. Every item below can be checked in the repo history or CHANGELOG.
+[Sola AIR](https://github.com/Rbm3267/sola-air) is a small reactive framework and compiler (about 7.5 kB gzipped core). The loop was distilled from builds including Sola AIR (first commit 2026-08-27). The examples below are drawn from its repo history. By 2026-11-13 it had 13 npm packages, a VS Code extension, a Chrome extension, and 137 pull requests. Every item below can be checked in the repo history or CHANGELOG.
 
 | Step | What happened on Sola AIR | Where to check |
 |---|---|---|
