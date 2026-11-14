@@ -62,4 +62,4 @@ This skill collects no data, transmits no telemetry, and requires no credentials
 
 ## Author
 
-XD Labs. MIT license.
+Bennett Moore @ XD Labs. MIT license.
