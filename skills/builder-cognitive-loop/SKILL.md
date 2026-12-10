@@ -24,7 +24,7 @@ A build rhythm for working with an AI coding assistant. AI makes code cheap to g
    Run the project's unit tests, browser tests, and any drift or config checks. Test the real thing in a real browser, not a simulation. Deploy to a development environment first and wait for explicit approval before production.
 
 6. **Write down every gotcha right away.**
-   When you resolve an undocumented behavior or deployment trap, append it to the project's `MEMORY.md` (or equivalent notes file) in the same session. The next session loads it, so the same problem is not solved twice.
+   When you resolve an undocumented behavior or deployment trap, append it to the project's notes file in the same session. The next session loads it, so the same problem is not solved twice.
 
 ## The four gates
 
@@ -33,7 +33,7 @@ A build rhythm for working with an AI coding assistant. AI makes code cheap to g
 | 1. Reject generic or janky UI | Visual craft and interaction | Cramped layouts, jumpy counters, default-AI styling, hype wording, off-center or wobbling SVG |
 | 2. Prevent regressions and silent failures | Runtime stability | Empty `catch` blocks, broken references, missing imports, unhandled null or empty states |
 | 3. Anchor to the host's standard model | Platform integrity | Custom tables or constructs where the platform already has a standard one; hard-coded IDs |
-| 4. Keep tooling out of tracked state | Operational cleanliness | Dev or observer tools writing to files or records that ship or sync; local tooling config or secrets in the repo |
+| 4. Keep tooling out of tracked state | Operational cleanliness | Dev or observer tools writing to files or records that ship or sync; local tooling config or private keys in the repo |
 
 ## Rules of use
 
