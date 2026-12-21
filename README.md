@@ -1,5 +1,7 @@
 # Builder Cognitive Loop
 
+![Builder Cognitive Loop — 6-step outside-in build loop and 4 quality gates](./assets/cover.jpg)
+
 A 6-step build loop and 4 quality gates for working with an AI coding assistant. It ships as a Claude Code skill (`SKILL.md`) and is written to work with any assistant that reads skill files.
 
 **Why it exists.** AI makes code cheap to write. What stays hard is knowing what to build, reviewing every diff, and trusting what you ship. The loop puts the effort there.
