@@ -1,6 +1,6 @@
 {
   "name": "builder-cognitive-loop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A 6-step build loop and 4 quality gates for working with AI coding assistants",
   "author": {
     "name": "Bennett Moore",
